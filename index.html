@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhayanandh – Web Developer</title>
+<meta name="claude:search" content="Personal portfolio for Dhayanandh, a web developer. Dark glowing hero with a typing headline, interactive chessboard, scrolling tech strip, project cards with glow hover, skills, education timeline and contact links. Teal and amber on navy, with a light theme option.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><b>D</b>Dhayanandh</a>
+  <div class="links">
+    <a class="hide" href="#projects">Projects</a><a class="hide" href="#skills">Skills</a><a class="hide" href="#education">Education</a><a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div id="glow"></div>
+  <div class="wrap">
+    <div>
+      <div class="pill"><i></i>Open to work</div>
+      <h1>Dhayanandh</h1>
+      <div class="type" id="type" aria-live="off"></div>
+      <p class="lead">I turn ideas into fast, friendly web apps with React, JavaScript and Python. Clean interfaces, clear code, real results.</p>
+      <div class="btns"><a class="btn primary" href="#projects">See my work</a><a class="btn ghost" href="#contact">Hire me</a></div>
+    </div>
+    <div class="stage">
+      <div class="board" id="board" aria-label="Interactive chessboard. Move across it to light up squares."></div>
+      <div class="code"><b>const</b> dhaya = {<br>&nbsp;&nbsp;role: <u>"Web Developer"</u>,<br>&nbsp;&nbsp;loves: <u>["React","Chess"]</u><br>};</div>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<main class="wrap">
+<section id="about" class="rv">
+  <h2>About me</h2>
+  <div class="about">
+    <p>I’m a detail-oriented web developer with a B.Sc. in Computer Science (84% aggregate). I build responsive apps, debug patiently and ship on time. Outside code, I think like a chess player: plan ahead, stay calm, find the efficient move.</p>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>Projects built end to end</span></div>
+      <div class="stat"><b>84%</b><span>B.Sc. Computer Science</span></div>
+      <div class="stat"><b>4</b><span>Core web technologies</span></div>
+      <div class="stat"><b>2</b><span>English and Tamil</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="rv">
+  <h2>Projects</h2>
+  <p class="sub">Three things I built from scratch.</p>
+  <div class="projects">
+    <article class="card c1"><div class="ban">📚</div><div class="in">
+      <h3>Library Management System</h3>
+      <ul><li>Find available books across multiple branches.</li><li>Automatic reminders before return due dates.</li><li>Accessible UI and a fast data structure for search.</li></ul>
+      <div class="tags"><span class="tag">Web app</span><span class="tag">Notifications</span><span class="tag">Search</span></div></div></article>
+    <article class="card c2"><div class="ban">⛅</div><div class="in">
+      <h3>Weather Application</h3>
+      <ul><li>Real-time weather for cities worldwide via REST APIs.</li><li>Dashboard with wind speed, temperature and humidity.</li></ul>
+      <div class="tags"><span class="tag">REST API</span><span class="tag">JavaScript</span><span class="tag">Responsive</span></div></div></article>
+    <article class="card c3"><div class="ban">✅</div><div class="in">
+      <h3>To-Do List Application</h3>
+      <ul><li>Modular task manager with inputs and live list rendering.</li><li>Add, track and delete tasks instantly.</li></ul>
+      <div class="tags"><span class="tag">DOM</span><span class="tag">Modular code</span><span class="tag">UI</span></div></div></article>
+  </div>
+  <p style="margin-top:26px"><a class="btn ghost" href="https://github.com/dhaya-nandh" target="_blank" rel="noopener">View code on GitHub</a></p>
+</section>
+
+<section id="skills" class="rv">
+  <h2>Skills</h2>
+  <div class="skills" style="margin-top:28px">
+    <div class="skill"><h3>🎨 Frontend</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span></div></div>
+    <div class="skill"><h3>💻 Languages</h3><div class="chips"><span>Python</span><span>Java</span></div></div>
+    <div class="skill"><h3>🛠️ Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>API integration</span></div></div>
+    <div class="skill"><h3>🧠 Strengths</h3><div class="chips"><span>Problem solving</span><span>Time management</span><span>Self-motivated</span></div></div>
+  </div>
+</section>
+
+<section id="education" class="rv">
+  <h2>Education</h2>
+  <div class="tl" style="margin-top:28px">
+    <div><h3>B.Sc. Computer Science</h3><p>Shanmuga Industries Arts and Science College · 2020–2023 · <em>84% aggregate</em></p></div>
+    <div><h3>Higher Secondary (12th)</h3><p>Gandhinagar Matriculation Higher Secondary School · 2020 · <em>70.1%</em></p></div>
+    <div><h3>Secondary School (10th)</h3><p>Gandhinagar Matriculation Higher Secondary School · 2018 · <em>72.2%</em></p></div>
+  </div>
+</section>
+
+<section id="beyond" class="rv">
+  <h2>Beyond code</h2>
+  <div class="play" style="margin-top:28px">
+    <div><span>♟️</span>Strategic chess<small>Planning moves ahead</small></div>
+    <div><span>🏏</span>Cricket<small>Teamwork and focus</small></div>
+    <div><span>🎧</span>Audio production<small>Sound and detail</small></div>
+    <div><span>📷</span>Photo editing<small>Visual polish</small></div>
+  </div>
+</section>
+
+<section id="contact" class="rv">
+  <div class="contact">
+    <h2>Let’s build something great</h2>
+    <p>I’m open to web developer roles and internships. Send a message and I’ll reply soon.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="mailto:dhayanandh4@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://github.com/dhaya-nandh" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn primary" href="https://wa.me/918682084088" target="_blank" rel="noopener">Whatsapp</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/dhayanandh/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 Dhayanandh. Built with HTML, CSS and JavaScript.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
